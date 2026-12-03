@@ -353,7 +353,7 @@ Make sure the Google Drive files are shared with **Anyone with the link – View
 Clone the repository:
 
 ```bash
-git clone [YOUR_GITHUB_REPOSITORY_URL](https://github.com/krishnendurajesh2005/Smart-Agriculture-System-with-Plant-Disease-detection-System.git)
+git clone (https://github.com/krishnendurajesh2005/Smart-Agriculture-System-with-Plant-Disease-detection-System.git)
 ```
 
 Navigate into the project directory:
